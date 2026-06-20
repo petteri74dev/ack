@@ -50,9 +50,9 @@
     "oxlint-tsgolint": "0.14.2",
     "tsdown": "0.15.11",
     "tsx": "4.21.0",
-    "turbo": "2.8.10",
+    "turbo": "2.9.14",
     "typescript": "5.9.3",
-    "vitest": "4.0.18"
+    "vitest": "4.1.0"
   },
   "engines": {
     "node": ">=22",
